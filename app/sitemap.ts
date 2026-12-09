@@ -4,7 +4,7 @@ import { SECTORS } from '@/lib/sectors';
 import { getGuias } from '@/lib/guias';
 import { absoluteUrl } from '@/lib/site';
 
-const LANZAMIENTO = '2026-12-09';
+const LANZAMIENTO = '2026-12-08';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const guias = getGuias();
