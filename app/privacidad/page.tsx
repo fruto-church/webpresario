@@ -14,7 +14,7 @@ export default function Privacidad() {
       <div className="contenedor">
         <h1>Política de privacidad</h1>
         <div className="prosa">
-          <p className="meta">Última actualización: 9 de diciembre de 2026.</p>
+          <p className="meta">Última actualización: 8 de diciembre de 2026.</p>
           <p>
             Esta política explica cómo trata los datos personales webpresario.co («Webpresario»), sitio operado por {OPERADOR}.
           </p>
