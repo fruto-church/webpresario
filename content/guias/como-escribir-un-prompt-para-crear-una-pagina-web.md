@@ -2,7 +2,7 @@
 title: "Cómo escribir un prompt para crear una página web (con plantilla)"
 h1: "Cómo escribir un prompt para crear una página web que sirva para vender"
 description: "Las seis partes de un buen prompt para crear la web de un negocio con IA, con ejemplos buenos y malos, una plantilla para copiar y las frases que evitan datos inventados."
-date: "2026-12-09"
+date: "2026-12-08"
 ---
 
 Un prompt es la instrucción que le das a una herramienta de inteligencia artificial. Cuando la instrucción es «hazme una página web para mi barbería», la IA tiene que adivinar casi todo: qué secciones poner, qué decir, qué colores usar, qué datos tienes. Y cuando adivina, rellena con frases genéricas y con datos que no son tuyos.

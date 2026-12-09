@@ -2,7 +2,7 @@
 title: "Cómo crear la página web de tu negocio con IA: guía paso a paso"
 h1: "Cómo crear la página web de tu negocio con IA, paso a paso"
 description: "Guía completa en español para crear la web de un negocio local con inteligencia artificial: qué preparar, qué pedirle a la IA, cómo revisar el resultado y cómo publicarlo con tu dominio."
-date: "2026-12-09"
+date: "2026-12-08"
 ---
 
 Hace unos años, tener una página web obligaba a elegir entre tres caminos: pagarle a alguien, pelearte con un constructor de plantillas o quedarte sin web. Hoy hay un cuarto camino. Le describes a una herramienta de inteligencia artificial la página que quieres y en unos minutos tienes un primer borrador que puedes ver, corregir y publicar.

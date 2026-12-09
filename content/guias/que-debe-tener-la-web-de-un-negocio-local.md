@@ -2,7 +2,7 @@
 title: "Qué debe tener la web de un negocio local: lista de revisión"
 h1: "Qué debe tener la web de un negocio local: la lista de revisión completa"
 description: "Lista de revisión para la página web de un restaurante, contratista, realtor o barbería: datos, contacto, confianza, móvil, velocidad, Google y normas del sector, con cómo comprobar cada punto."
-date: "2026-12-09"
+date: "2026-12-08"
 ---
 
 La web de un negocio local no compite por ser la más bonita. Compite por resolver rápido las dudas de alguien que está a punto de elegir entre tú y el siguiente resultado de Google. Si la persona encuentra tu teléfono, entiende qué haces, ve que eres de fiar y puede escribirte con un toque, la web cumple. Si tiene que buscar el horario, hacer zoom en un menú escaneado o adivinar si atiendes en su zona, se va.

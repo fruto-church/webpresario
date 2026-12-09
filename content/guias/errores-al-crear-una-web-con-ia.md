@@ -2,7 +2,7 @@
 title: "12 errores al crear una web con IA (y cómo corregirlos)"
 h1: "Los errores más comunes al crear la web de tu negocio con IA, y cómo corregirlos"
 description: "Los fallos que más se repiten en las webs de negocios hechas con inteligencia artificial, desde datos inventados hasta botones de WhatsApp que no abren, con la petición exacta para corregir cada uno."
-date: "2026-12-09"
+date: "2026-12-08"
 ---
 
 Las herramientas de inteligencia artificial han hecho muy fácil tener una página web en una tarde. También han hecho muy fácil publicar una web con errores que nadie revisó. Algunos son de estética y apenas importan. Otros cuestan clientes todos los días sin que te des cuenta: un botón que no abre WhatsApp, un horario equivocado o una reseña inventada que un cliente reconoce.

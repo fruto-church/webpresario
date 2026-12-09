@@ -2,7 +2,7 @@
 title: "Dominio, hosting y cómo publicar tu web hecha con IA"
 h1: "Dominio, hosting y DNS: cómo publicar la web que hiciste con IA"
 description: "Explicación sin tecnicismos de qué es un dominio, qué es el hosting y cómo conectar los dos para publicar con tu propia dirección la web que creaste con inteligencia artificial."
-date: "2026-12-09"
+date: "2026-12-08"
 ---
 
 Ya tienes tu web. La ves en la herramienta de IA, funciona en el teléfono y los botones abren WhatsApp. Ahora falta lo que para mucha gente es la parte más confusa: que esté en internet con tu propia dirección, como `tunegocio.com`, y que cualquiera pueda abrirla.
