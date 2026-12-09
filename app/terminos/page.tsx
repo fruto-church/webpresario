@@ -14,7 +14,7 @@ export default function Terminos() {
       <div className="contenedor">
         <h1>Términos de uso</h1>
         <div className="prosa">
-          <p className="meta">Última actualización: 9 de diciembre de 2026.</p>
+          <p className="meta">Última actualización: 8 de diciembre de 2026.</p>
           <p>Al usar webpresario.co («Webpresario»), sitio operado por {OPERADOR}, aceptas estas condiciones.</p>
           <h2>Uso de los prompts</h2>
           <p>
