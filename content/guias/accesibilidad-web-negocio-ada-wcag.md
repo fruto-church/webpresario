@@ -114,7 +114,7 @@ Las herramientas de IA generan webs con buen aspecto, pero suelen repetir los mi
 
 **Qué es:** texto gris claro sobre blanco, texto blanco sobre un color pastel, texto encima de una foto sin fondo detrás.
 
-**Qué piden las WCAG (nivel AA):** una relación de contraste de al menos **4,5:1** para el texto normal y de **3:1** para el texto grande (aproximadamente 24 píxeles, o 18,5 píxeles si está en negrita). Los bordes de los campos de formulario y los iconos que sirven para algo también necesitan al menos **3:1** con el fondo.
+**Qué piden las WCAG (nivel AA):** una relación de contraste de al menos **4,5:1** para el texto normal y de **3:1** para el texto grande (aproximadamente 24 píxeles, o 18,7 píxeles si está en negrita). Los bordes de los campos de formulario y los iconos que sirven para algo también necesitan al menos **3:1** con el fondo.
 
 **Cómo detectarlo:** WAVE y Lighthouse lo marcan. También puedes usar un comprobador de contraste, como el de WebAIM: pones los dos colores y te da la relación.
 
@@ -471,7 +471,7 @@ Si tu web pasa esta lista, también pasa buena parte del bloque de accesibilidad
 
 ### ¿Mi negocio es demasiado pequeño para preocuparse por esto?
 
-La guía del Departamento de Justicia en ADA.gov no hace una excepción por tamaño para los negocios abiertos al público. Pero más allá de la ley, una web accesible es una web que más clientes pueden usar, y los arreglos de una web pequeña son pocos y baratos en tiempo. Es una de las mejoras con mejor relación entre esfuerzo y beneficio.
+La guía del Departamento de Justicia en ADA.gov habla de los negocios abiertos al público en general y no menciona ninguna excepción por tamaño. Pero más allá de la ley, una web accesible es una web que más clientes pueden usar, y los arreglos de una web pequeña son pocos y baratos en tiempo. Es una de las mejoras con mejor relación entre esfuerzo y beneficio.
 
 ### ¿Basta con sacar 100 en Lighthouse?
 

@@ -79,7 +79,7 @@ Si eres contratista con licencia en Florida, hay normas que afectan a tus cotiza
 
 - **Número de licencia.** La sección 489.119 de los Estatutos de Florida exige incluir el número de certificación o registro del contratista en las ofertas, contratos y anuncios. Ponlo en el encabezado de tu plantilla de cotización, igual que en la web; la guía de la [página web para contratistas](/guias/pagina-web-contratista-con-ia) explica cómo mostrarlo también allí.
 - **Aviso del fondo de recuperación.** La sección 489.1425 exige que los contratos de reparación, mejora o construcción de vivienda residencial incluyan un aviso escrito sobre los derechos del consumidor ante el Florida Homeowners' Construction Recovery Fund, salvo cuando el valor de la mano de obra y los materiales no supera los 2.500 dólares.
-- **Aviso sobre los gravámenes (liens).** La sección 713.015 exige un aviso obligatorio sobre la ley de gravámenes de construcción en los contratos directos de mejoras en viviendas residenciales cuando el contrato supera los 2.500 dólares.
+- **Aviso sobre los gravámenes (liens).** La sección 713.015 exige un aviso obligatorio sobre la ley de gravámenes de construcción en los contratos directos de mejoras en viviendas residenciales de una a cuatro unidades cuando el contrato supera los 2.500 dólares.
 
 Si tu cotización, una vez firmada por el cliente, funciona como el contrato, esos avisos deben estar en ella o en el contrato que firméis después. No le pidas a la IA que redacte esos avisos de memoria: copia el texto que exige la ley desde la fuente oficial o el que te dé tu abogado, y pídele a la IA solo que respete el formato.
 
@@ -250,7 +250,7 @@ Si el cliente te contactó por teléfono o te dijo que prefiere llamadas, sustit
 Responder y dar seguimiento a una persona que **te pidió una cotización** es muy distinto de enviar publicidad a una lista de números. Aun así, conviene conocer el marco:
 
 - La ley federal **TCPA**, que aplica la Comisión Federal de Comunicaciones (FCC), regula las llamadas y los mensajes de texto automatizados y de telemercadeo, y pone el foco en el consentimiento de la persona.
-- En Florida, la **Ley de Solicitud Telefónica de Florida** (sección 501.059 de los Estatutos de Florida) regula las llamadas y los mensajes de venta.
+- En Florida, la **sección 501.059 de los Estatutos de Florida**, sobre solicitud telefónica (*telephone solicitation*), regula las llamadas, los mensajes de texto y los mensajes de voz de venta.
 
 La recomendación práctica: limita el seguimiento a **la cotización que el cliente pidió**, desde tu número habitual, sin promociones ajenas a esa solicitud, y para si el cliente te lo pide. No añadas esos contactos a listas de ofertas o campañas sin un permiso claro y separado. Si quieres automatizar envíos o hacer campañas, lee las normas oficiales enlazadas en las fuentes y consulta a un profesional antes de empezar.
 
@@ -419,5 +419,5 @@ No te lo recomendamos. Puede ayudarte a ordenar partidas o a revisar sumas, pero
 - Florida Senate. [Estatutos de Florida, sección 489.119 (organizaciones empresariales; número de certificación o registro)](https://m.flsenate.gov/statutes/489.119).
 - Florida Senate. [Estatutos de Florida, sección 489.1425 (aviso del fondo de recuperación en contratos residenciales)](https://www.flsenate.gov/Laws/Statutes/2025/489.1425).
 - Florida Senate. [Estatutos de Florida, sección 713.015 (aviso obligatorio en contratos directos de mejoras residenciales)](https://www.flsenate.gov/Laws/Statutes/2025/713.015).
-- Florida Legislature. [Estatutos de Florida, sección 501.059 (Florida Telephone Solicitation Act)](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.059.html).
+- Florida Senate. [Estatutos de Florida, sección 501.059 (solicitud telefónica)](https://m.flsenate.gov/statutes/501.059).
 - Federal Communications Commission. [Stop Unwanted Robocalls and Texts](https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts) (TCPA y consentimiento para llamadas y mensajes).
