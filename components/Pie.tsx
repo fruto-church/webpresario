@@ -28,6 +28,7 @@ export default function Pie() {
           <p style={{ fontWeight: 750, margin: '0 0 8px' }}>Webpresario</p>
           <ul>
             <li><Link href="/guias">Guías</Link></li>
+            <li><Link href="/explorador">Explorador de ideas</Link></li>
             <li><Link href="/sobre">Quiénes somos</Link></li>
             <li><Link href="/contacto">Contacto</Link></li>
             <li><Link href="/privacidad">Privacidad</Link></li>

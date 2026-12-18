@@ -13,9 +13,13 @@ export type Guia = {
   sector?: string;
   html: string;
   words: number;
+  idea?: number;
+  puntaje?: string;
+  lente?: string;
 };
 
 const DIR = path.join(process.cwd(), 'content', 'guias');
+export const DIR_EXPLORADOR = path.join(process.cwd(), 'content', 'explorador');
 
 function contarPalabras(md: string): number {
   return md
@@ -25,17 +29,20 @@ function contarPalabras(md: string): number {
     .filter(Boolean).length;
 }
 
-export function getGuias(): Guia[] {
-  if (!fs.existsSync(DIR)) return [];
+// Lista los artículos de una carpeta, del más reciente al más antiguo.
+export function getGuias(dir: string = DIR): Guia[] {
+  if (!fs.existsSync(dir)) return [];
   return fs
-    .readdirSync(DIR)
+    .readdirSync(dir)
     .filter((f) => f.endsWith('.md'))
-    .map((f) => getGuia(f.replace(/\.md$/, ''))!)
-    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title)));
+    .map((f) => getGuia(f.replace(/\.md$/, ''), dir)!)
+    .sort((a, b) =>
+      a.date < b.date ? 1 : a.date > b.date ? -1 : (b.idea ?? 0) - (a.idea ?? 0) || a.title.localeCompare(b.title),
+    );
 }
 
-export function getGuia(slug: string): Guia | undefined {
-  const file = path.join(DIR, `${slug}.md`);
+export function getGuia(slug: string, dir: string = DIR): Guia | undefined {
+  const file = path.join(dir, `${slug}.md`);
   if (!fs.existsSync(file)) return undefined;
   const { data, content } = matter(fs.readFileSync(file, 'utf8'));
   let html = marked.parse(content, { async: false }) as string;
@@ -48,6 +55,9 @@ export function getGuia(slug: string): Guia | undefined {
     date: String(data.date),
     updated: String(data.updated || data.date),
     sector: data.sector,
+    idea: data.idea ? Number(data.idea) : undefined,
+    puntaje: data.puntaje ? String(data.puntaje) : undefined,
+    lente: data.lente ? String(data.lente) : undefined,
     html,
     words: contarPalabras(content),
   };

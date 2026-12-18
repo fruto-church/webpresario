@@ -11,6 +11,7 @@ export default function Cabecera() {
         <nav className="nav" aria-label="Principal">
           <Link href="/prompts">Prompts</Link>
           <Link href="/guias">Guías</Link>
+          <Link href="/explorador">Explorador de ideas de negocios sin fronteras</Link>
           <Link href="/sobre">Quiénes somos</Link>
         </nav>
       </div>
