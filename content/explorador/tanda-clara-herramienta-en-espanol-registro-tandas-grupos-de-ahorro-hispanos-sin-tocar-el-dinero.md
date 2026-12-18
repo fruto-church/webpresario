@@ -18,6 +18,8 @@ Fue la **Idea 152** de la corrida del **Explorador de ideas de negocios sin fron
 
 > **Aviso:** Este artículo es una exploración de una idea de negocio basada en una investigación hecha con fuentes públicas en diciembre de 2026. **La investigación no buscó apps de tandas en EE. UU.**: podría haber ya varias. La herramienta **no debe custodiar ni mover dinero**, y debe **avisar que la tanda es un acuerdo privado sin garantía**. No es asesoría legal ni financiera. Esa corrida abrió con éxito 9 páginas, menos de las 10 que pide su rutina.
 
+> **Actualización:** en la corrida de la tarde del mismo 9 de diciembre de 2026, el Explorador buscó apps de tandas en EE. UU. y encontró **TandaPlus**, que registra tandas de hasta 10 miembros **gratis**, tiene versión en español y **nunca recibe, guarda ni transfiere dinero**. Es decir, esta idea ya tiene un competidor gratuito. El diario propuso un giro: la **Idea 158, "Círculo que Construye Crédito"**.
+
 ## La idea en una frase
 
 **Una herramienta en español** para **llevar el registro de tandas y grupos de ahorro** (aportes, turnos, recordatorios por WhatsApp, comprobantes), **sin tocar el dinero**, por **USD 3–5 al mes por grupo**.
