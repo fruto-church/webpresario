@@ -359,6 +359,8 @@ En ese caso, la experiencia acumulada con certificadoras y distribuidores puede 
 
 Lo aprendido nunca se pierde: cada proceso deja contactos y conocimiento útil.
 
+Y cada productor bien atendido es una recomendación para el siguiente.
+
 ## Variantes de la idea
 
 - **Solo kosher** o **solo halal**, para especializarse.
