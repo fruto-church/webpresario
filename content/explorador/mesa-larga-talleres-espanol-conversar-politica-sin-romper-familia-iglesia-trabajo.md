@@ -289,6 +289,10 @@ Según el diario, el primer paso es preguntar a Braver Angels si tienen material
 
 Sin esa persona al lado, el taller sería, por más buena intención que tenga, la opinión de un solo lado sobre cómo debe conversar el otro. Con ella, se convierte en un ejemplo vivo de lo que enseña.
 
+## Una mesa donde caben todos
+
+Al final, la idea se resume en una imagen sencilla: una mesa familiar larga, el domingo, donde el abuelo, la prima recién llegada y el nieto nacido aquí pueden comer juntos aunque piensen distinto. El taller no pretende que se pongan de acuerdo; pretende que sigan sentándose a la misma mesa.
+
 ## Variantes de la idea
 
 - **Para familias**, en formato de taller abierto un sábado.
