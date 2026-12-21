@@ -6,6 +6,8 @@ import BannerForgeFlow from '@/components/BannerForgeFlow';
 import JsonLd from '@/components/JsonLd';
 import { absoluteUrl } from '@/lib/site';
 
+const AUTOR = { '@type': 'Person', name: 'A. Vera', url: absoluteUrl('/sobre') };
+
 type Params = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
@@ -30,6 +32,8 @@ export default async function GuiaPage({ params }: Params) {
   if (!g) notFound();
   const otras = getGuias().filter((x) => x.slug !== g.slug).slice(0, 4);
   const url = absoluteUrl(`/guias/${g.slug}`);
+  const faq = g.faq && g.faq.length > 0 ? g.faq : null;
+  const faqSchema = g.faqSchema.length > 0 ? g.faqSchema : null;
   return (
     <>
       <JsonLd
@@ -44,7 +48,7 @@ export default async function GuiaPage({ params }: Params) {
               dateModified: g.updated,
               inLanguage: 'es',
               mainEntityOfPage: url,
-              author: { '@type': 'Organization', name: 'Webpresario', url: absoluteUrl('/') },
+              author: AUTOR,
               publisher: { '@type': 'Organization', name: 'Webpresario', url: absoluteUrl('/') },
             },
             {
@@ -55,6 +59,18 @@ export default async function GuiaPage({ params }: Params) {
                 { '@type': 'ListItem', position: 3, name: g.h1, item: url },
               ],
             },
+            ...(faqSchema
+              ? [
+                  {
+                    '@type': 'FAQPage',
+                    mainEntity: faqSchema.map((f) => ({
+                      '@type': 'Question',
+                      name: f.q,
+                      acceptedAnswer: { '@type': 'Answer', text: f.a },
+                    })),
+                  },
+                ]
+              : []),
           ],
         }}
       />
@@ -70,11 +86,24 @@ export default async function GuiaPage({ params }: Params) {
         <div className="contenedor">
           <h1 style={{ maxWidth: '15em' }}>{g.h1}</h1>
           <p className="meta">
-            Publicada el {fechaLarga(g.date)}
+            Por A. Vera. Publicada el {fechaLarga(g.date)}
             {g.updated !== g.date ? `, actualizada el ${fechaLarga(g.updated)}` : ''}. Lectura de unos {Math.max(1, Math.round(g.words / 220))} minutos.
           </p>
           <div className="detalle-grid" style={{ marginTop: 24 }}>
-            <div className="prosa" dangerouslySetInnerHTML={{ __html: g.html }} />
+            <div style={{ minWidth: 0 }}>
+              <div className="prosa" dangerouslySetInnerHTML={{ __html: g.html }} />
+              {faq && (
+                <section className="prosa" aria-labelledby="preguntas-frecuentes" style={{ marginTop: 32 }}>
+                  <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                  {faq.map((f) => (
+                    <div key={f.q}>
+                      <h3>{f.q}</h3>
+                      <p>{f.a}</p>
+                    </div>
+                  ))}
+                </section>
+              )}
+            </div>
             <aside>
               <BannerForgeFlow sector={g.sector} campaign={`guia-${g.slug}`} />
             </aside>

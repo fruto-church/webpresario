@@ -768,6 +768,12 @@ export function ejemploPath(p: PromptItem): string {
   return `/ejemplos/${p.slug}.html`;
 }
 
+/** JPG original: se usa en Open Graph y JSON-LD (mejor compatibilidad con redes sociales). */
 export function previewPath(p: PromptItem): string {
   return `/previews/${p.slug}.jpg`;
+}
+
+/** Versión WebP de la misma vista previa, para mostrarla en la página. */
+export function previewWebpPath(p: PromptItem): string {
+  return `/previews/${p.slug}.webp`;
 }
