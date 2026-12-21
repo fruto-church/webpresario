@@ -1,0 +1,17 @@
+name: Avisar a buscadores (IndexNow)
+on:
+  push:
+    branches: [main]
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Espera a que Vercel termine de publicar antes de avisar.
+      - run: sleep 180
+      - run: node scripts/indexnow.mjs "${{ github.event.before }}" "${{ github.sha }}"

@@ -26,6 +26,7 @@ export function GET() {
     linea('Explorador de ideas de negocio', '/explorador', 'ideas de negocio legales explicadas a fondo'),
     linea('Quiénes somos', '/sobre'),
     linea('Contacto', '/contacto'),
+    linea('Texto completo para IA (llms-full.txt)', '/llms-full.txt', 'todas las guías y los prompts en Markdown'),
     '',
     '## Guías',
     '',
