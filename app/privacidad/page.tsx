@@ -14,7 +14,7 @@ export default function Privacidad() {
       <div className="contenedor">
         <h1>Política de privacidad</h1>
         <div className="prosa">
-          <p className="meta">Última actualización: 8 de diciembre de 2026.</p>
+          <p className="meta">Última actualización: 21 de diciembre de 2026.</p>
           <p>
             Esta política explica cómo trata los datos personales webpresario.co («Webpresario»), sitio operado por {OPERADOR}.
           </p>
@@ -24,10 +24,15 @@ export default function Privacidad() {
             <li><strong>Mensajes que nos envías.</strong> Si nos escribes, usamos tu nombre, tu forma de contacto y tu mensaje solo para responderte.</li>
           </ul>
           <p>Webpresario no tiene cuentas de usuario ni formularios de pago, y no vendemos datos personales.</p>
-          <h2>Cookies y publicidad</h2>
+          <h2>Cookies, medición y publicidad</h2>
           <p>
-            Por ahora, Webpresario no instala cookies propias de publicidad ni de seguimiento. Si en el futuro activamos
-            herramientas de medición o publicidad de terceros, como Google AdSense, actualizaremos esta página antes de
+            Usamos Google Analytics para contar visitas y saber qué páginas se leen y de dónde llegan. Usa cookies y
+            recibe datos como la página, el tipo de dispositivo y la ubicación aproximada. No le enviamos lo que nos
+            escribes. Puedes bloquear las cookies en tu navegador y el sitio funciona igual.
+          </p>
+          <p>
+            Por ahora, Webpresario no muestra publicidad de terceros. Si en el futuro activamos una herramienta de
+            publicidad, como Google AdSense, actualizaremos esta página antes de
             hacerlo. En ese caso, terceros como Google podrían usar cookies para mostrar anuncios según tus visitas a
             este y otros sitios. Puedes consultar{' '}
             <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google la información de los sitios que usan sus servicios</a>{' '}
