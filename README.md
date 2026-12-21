@@ -12,7 +12,7 @@ Prompts en español y guías para que dueños de negocios hispanos creen su web 
 - `lib/prompts.ts`: los 20 prompts (texto, intro y consejos).
 - `content/guias/*.md`: guías en Markdown (frontmatter con fechas entre comillas).
 - `public/ejemplos/`: ejemplos HTML (generados con `node scripts/build-ejemplos.mjs`).
-- `public/previews/`: capturas de los ejemplos (`node scripts/capturar-previews.cjs`, requiere Playwright).
+- `public/previews/`: capturas de los ejemplos en JPG (Open Graph y JSON-LD) y WebP (las que se muestran en la página), generadas con `node scripts/capturar-previews.cjs` (requiere Playwright).
 - `lib/site.ts`: URL, enlaces UTM a ForgeFlow, responsable legal (`OPERADOR`) y correo de contacto (`CONTACT_EMAIL`).
 
 ## Añadir una guía

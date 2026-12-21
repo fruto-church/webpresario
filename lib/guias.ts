@@ -16,10 +16,45 @@ export type Guia = {
   idea?: number;
   puntaje?: string;
   lente?: string;
+  /** Preguntas frecuentes opcionales del frontmatter (`faq:` con `q` y `a`); se pintan al final de la guía. */
+  faq?: { q: string; a: string }[];
+  /** Preguntas frecuentes para el JSON-LD: las del frontmatter o, si no hay, las de la sección del cuerpo. */
+  faqSchema: { q: string; a: string }[];
 };
 
 const DIR = path.join(process.cwd(), 'content', 'guias');
 export const DIR_EXPLORADOR = path.join(process.cwd(), 'content', 'explorador');
+
+/** Convierte Markdown en línea a texto plano (para el JSON-LD de las preguntas frecuentes). */
+function textoPlano(md: string): string {
+  const html = marked.parseInline(md, { async: false }) as string;
+  return html
+    .replace(/<[^>]+>/g, '')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Lee la sección «## Preguntas frecuentes» del cuerpo (cada «### pregunta» seguida de su respuesta)
+ * para el JSON-LD FAQPage. La sección ya se ve en la página, así que no se vuelve a pintar.
+ */
+function faqDelCuerpo(md: string): { q: string; a: string }[] {
+  const m = md.match(/^## Preguntas frecuentes[^\n]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
+  if (!m) return [];
+  return m[1]
+    .split(/^### /m)
+    .slice(1)
+    .map((bloque) => {
+      const [pregunta, ...resto] = bloque.split('\n');
+      return { q: textoPlano(pregunta), a: textoPlano(resto.join('\n').trim()) };
+    })
+    .filter((f) => f.q && f.a);
+}
 
 function contarPalabras(md: string): number {
   return md
@@ -46,6 +81,11 @@ export function getGuia(slug: string, dir: string = DIR): Guia | undefined {
   if (!fs.existsSync(file)) return undefined;
   const { data, content } = matter(fs.readFileSync(file, 'utf8'));
   let html = marked.parse(content, { async: false }) as string;
+  const faqFront: { q: string; a: string }[] = Array.isArray(data.faq)
+    ? data.faq
+        .filter((x: { q?: unknown; a?: unknown }) => x && x.q && x.a)
+        .map((x: { q: unknown; a: unknown }) => ({ q: String(x.q).trim(), a: String(x.a).trim() }))
+    : [];
   html = html.replace(/<table>/g, '<div class="tabla"><table>').replace(/<\/table>/g, '</table></div>');
   return {
     slug,
@@ -58,6 +98,8 @@ export function getGuia(slug: string, dir: string = DIR): Guia | undefined {
     idea: data.idea ? Number(data.idea) : undefined,
     puntaje: data.puntaje ? String(data.puntaje) : undefined,
     lente: data.lente ? String(data.lente) : undefined,
+    faq: faqFront.length > 0 ? faqFront : undefined,
+    faqSchema: faqFront.length > 0 ? faqFront : faqDelCuerpo(content),
     html,
     words: contarPalabras(content),
   };

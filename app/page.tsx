@@ -36,7 +36,7 @@ export default function Inicio() {
           </div>
           <div className="demo-prompt">
             <div className="vista">
-              <img src="/previews/web-completa-restaurante.jpg" alt="Ejemplo de web de restaurante con la estructura de un prompt de Webpresario" width={1200} height={800} />
+              <img src="/previews/web-completa-restaurante.webp" alt="Ejemplo de web de restaurante con la estructura de un prompt de Webpresario" width={1200} height={800} />
             </div>
             <div className="ficha" aria-label="Fragmento de un prompt">
               <p>Actúa como diseñador web especializado en restaurantes hispanos. Crea una página web de una sola página para mi restaurante…</p>
