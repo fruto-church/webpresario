@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import Cabecera from '@/components/Cabecera';
+import GoogleAnalytics from '@/components/GoogleAnalytics';
 import Pie from '@/components/Pie';
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/site';
 
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Cabecera />
         <main id="contenido">{children}</main>
         <Pie />
+        <GoogleAnalytics />
       </body>
     </html>
   );
