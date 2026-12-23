@@ -199,7 +199,7 @@ La validación de 7 días casi no cuesta: lectura de la ley, llamadas, conversac
 
 **Anuncios pequeños en Meta** dirigidos a familias hispanas de Florida, con fotos de las cocineras (con su permiso).
 
-**El Mercado de Noche del Templo** (idea 298), donde la caja puede mostrarse y venderse.
+**El Mercado de Noche del Templo** (idea 227), donde la caja puede mostrarse y venderse.
 
 ## Guion para ofrecer la caja
 
@@ -379,7 +379,7 @@ Para imaginar el trabajo de una cocinera, este es un día ilustrativo:
 
 ## Ideas relacionadas del Explorador
 
-- **Idea 298, Mercado de Noche del Templo:** donde las cocineras pueden vender.
+- **Idea 227, Mercado de Noche del Templo:** donde las cocineras pueden vender.
 - **Idea 276, Despensa Rotativa:** el kit de huracán renovado cada año.
 - **Idea 293, Dátiles de Mexicali para el Ramadán.**
 

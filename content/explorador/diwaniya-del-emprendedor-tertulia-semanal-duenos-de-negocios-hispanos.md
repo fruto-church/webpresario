@@ -319,7 +319,7 @@ En Kuwait, la diwaniya lleva generaciones uniendo a la gente alrededor del café
 
 ## Ideas relacionadas del Explorador
 
-- **Idea 298, Mercado de Noche del Templo:** mercado nocturno de temporada en salones de iglesia.
+- **Idea 227, Mercado de Noche del Templo:** mercado nocturno en el estacionamiento de iglesias.
 - **Idea 299, Cafetero del Velorio:** cafecito servido a mano en reuniones de duelo.
 - **Idea 280, Cumpleaños en el Salón:** llenar los salones de iglesia los sábados.
 
