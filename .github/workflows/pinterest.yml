@@ -1,0 +1,32 @@
+name: Pinterest (pines diarios)
+# Prueba de 90 días: cada día suma hasta 2 pines nuevos al feed RSS de cada tablero.
+# Pinterest lee los feeds una vez al día (Auto-publish en la cuenta) y crea los pines solo.
+on:
+  schedule:
+    - cron: "11 14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pinterest
+  cancel-in-progress: false
+jobs:
+  pines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "pillow>=11,<14"
+      - name: Agregar los pines de hoy
+        run: python3 scripts/pinterest/pines.py scripts/pinterest/config.json
+      - name: Guardar
+        run: |
+          git add public/pinterest scripts/pinterest/estado.json
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          # Mismo autor que el resto del repo: con otro, Vercel no despliega.
+          git -c user.name="fruto-church" -c user.email=osverakc@gmail.com commit -m "Pinterest: pines del $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 10; done
+          exit 1

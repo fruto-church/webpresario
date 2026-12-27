@@ -1,0 +1,50 @@
+{
+  "marca": "Webpresario",
+  "sitio": "https://webpresario.co",
+  "dominio": "webpresario.co",
+  "idioma": "es",
+  "salida": "public/pinterest",
+  "quitar_del_titulo": [
+    "Webpresario"
+  ],
+  "colores": {
+    "oscuro": "#13233f",
+    "acento": "#ffc93c",
+    "claro": "#eef1f5",
+    "texto_acento": "#13233f"
+  },
+  "fuentes": [
+    {
+      "tipo": "md",
+      "glob": "content/guias/*.md",
+      "url": "https://webpresario.co/guias/{slug}",
+      "tablero": "pagina-web-con-ia"
+    },
+    {
+      "tipo": "md",
+      "glob": "content/explorador/*.md",
+      "url": "https://webpresario.co/explorador/{slug}",
+      "tablero": "ideas-de-negocio"
+    }
+  ],
+  "tableros": [
+    {
+      "id": "pagina-web-con-ia",
+      "nombre": "Página web para tu negocio con IA",
+      "etiqueta": "GUÍA PRÁCTICA"
+    },
+    {
+      "id": "ideas-de-negocio",
+      "nombre": "Ideas de negocio para hispanos en EE. UU.",
+      "etiqueta": "IDEA DE NEGOCIO"
+    }
+  ],
+  "raiz_repo": "../..",
+  "ruta_web": "/pinterest",
+  "semilla": 6,
+  "por_dia": 2,
+  "dias_variante_b": 30,
+  "dias_en_feed": 21,
+  "max_items_feed": 60,
+  "campana": "pinterest-90d"
+}
