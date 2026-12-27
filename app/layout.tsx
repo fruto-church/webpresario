@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   openGraph: { siteName: SITE_NAME, locale: 'es_US', type: 'website' },
   icons: { icon: '/favicon.svg' },
+  other: { 'p:domain_verify': '41c8ed159f14268bfe09dba9e6a44a54' }, // Pinterest: reclamo del sitio
 };
 
 export const viewport: Viewport = { themeColor: '#13233f' };
